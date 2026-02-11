@@ -1,0 +1,29 @@
+# Bağımlılıklar
+node_modules/
+
+# Ortam ve gizlilik
+.env
+.env.local
+.env.*.local
+
+# Veri (Supabase kullanıyorsan repoda olması gerekmez; yoksa data/ kullanılır)
+data/
+tmp/
+
+# Log
+*.log
+npm-debug.log*
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build / dağıtım
+dist/
+build/

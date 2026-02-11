@@ -1,0 +1,18 @@
+{
+  "name": "telegram-invoice-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "diff": "git diff",
+    "status": "git status"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.95.3",
+    "dotenv": "^16.4.5",
+    "node-telegram-bot-api": "^0.66.0",
+    "openai": "^4.28.0",
+    "xlsx": "^0.18.5"
+  }
+}
